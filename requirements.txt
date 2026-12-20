@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+openpyxl
+scikit-learn
+statsmodels
+sqlalchemy
+pyodbc
+snowflake-connector-python[pandas]
+jupyter
+ipykernel
